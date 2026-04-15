@@ -1,0 +1,16 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npx tsc:*)",
+      "Bash(netstat -ano)",
+      "mcp__ide__getDiagnostics",
+      "Bash(ls D:/OpenCare/node_modules/react/*.d.ts)",
+      "Bash(findstr :3007)",
+      "Bash(xargs wc:*)",
+      "Bash(npm run:*)",
+      "Bash(grep -E \"\\\\.\\(tsx?|jsx?\\)$\")",
+      "Bash(xargs grep:*)",
+      "Bash(ls:*)"
+    ]
+  }
+}

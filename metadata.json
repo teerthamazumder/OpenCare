@@ -1,0 +1,8 @@
+{
+  "name": "OpenCare",
+  "description": "A two-sided healthcare marketplace connecting patients with verified providers for consultations, prescriptions, and more.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
